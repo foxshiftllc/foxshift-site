@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FoxShift LLC</title>
-<meta name="description" content="FoxShift LLC builds software tools. Our current product is Wardrill, a Warhammer 40,000 list-building and tournament-prep companion.">
+<meta name="description" content="FoxShift LLC builds software and games. Wardrill, a Warhammer 40,000 list-building and tournament-prep companion, is available now.">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="FoxShift LLC">
-<meta property="og:description" content="FoxShift LLC builds software tools. Our current product is Wardrill.">
+<meta property="og:description" content="FoxShift LLC builds software and games. Wardrill is available now.">
 <meta property="og:image" content="https://foxshift.net/assets/og-image.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,9 +24,16 @@
   .brand { display:block; margin:0 0 8px; }
   .brand img { display:block; height:56px; width:auto; max-width:100%; }
   .tag { color:var(--muted); margin:0 0 40px; }
+  .group { margin:36px 0 14px; font-size:.85rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  .tag + .group { margin-top:0; }
+  .note { color:var(--muted); margin:0 0 16px; font-size:.95rem; }
   .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:24px; margin-bottom:20px; }
-  .card h2 { margin:0 0 8px; font-size:1.15rem; }
+  .card h2, .card h3 { margin:0 0 8px; font-size:1.15rem; }
   .card p { margin:0 0 14px; color:var(--muted); }
+  .card > :last-child { margin-bottom:0; }
+  .card .status { display:inline-block; margin:0 0 10px; padding:1px 10px; border:1px solid var(--line); border-radius:999px; font-size:.78rem; font-weight:600; color:var(--muted); }
+  .card .status.live { border-color:var(--accent); color:var(--accent); }
+  .card .actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; }
   a { color:var(--accent); }
   .button { display:inline-block; padding:10px 18px; border-radius:8px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; }
   footer { margin-top:40px; color:var(--muted); font-size:.85rem; }
@@ -41,15 +48,44 @@
       <img src="assets/logo-horizontal-orange.png" alt="FoxShift LLC" width="900" height="239">
     </picture>
   </h1>
-  <p class="tag">We build software tools.</p>
+  <p class="tag">We build software and games.</p>
+
+  <h2 class="group">Available now</h2>
 
   <section class="card">
-    <h2>Wardrill</h2>
+    <p class="status live">Available: web, iPhone and Android</p>
+    <h3>Wardrill</h3>
     <p>Wardrill is a Warhammer 40,000 companion for players: build and check army lists, practice the rules, and prepare for tournaments.</p>
-    <a class="button" href="https://wardrill.app">Visit wardrill.app</a>
+    <p class="actions">
+      <a class="button" href="https://wardrill.app">Visit wardrill.app</a>
+      <a href="https://apps.apple.com/app/id6774758492">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.wardrill.datacarddrill">Google Play</a>
+    </p>
+    <p>The <a href="https://chromewebstore.google.com/detail/wardrill-bcp-companion/mafgiaefbebmoalgimfjkeamcmkcfghm">Wardrill BCP Companion</a> Chrome extension syncs your Best Coast Pairings tournament data with Wardrill.</p>
+  </section>
+
+  <h2 class="group">In development and testing</h2>
+  <p class="note">These projects are not publicly released. Features and plans may change.</p>
+
+  <section class="card">
+    <p class="status">Closed beta: Windows</p>
+    <h3>Manufactorum Desktop</h3>
+    <p>Wardrill's army builder as a desktop app.</p>
   </section>
 
   <section class="card">
+    <p class="status">iOS and Android release in preparation</p>
+    <h3>Dr. Hydro: Hydroponics for Kids</h3>
+    <p>An educational game about hydroponics, for iOS and Android.</p>
+  </section>
+
+  <section class="card">
+    <p class="status">iOS release in preparation</p>
+    <h3>SimBee</h3>
+    <p>A single-player game about bees and managing a hive.</p>
+  </section>
+
+  <section class="card" style="margin-top:36px">
     <h2>Contact</h2>
     <p>Questions, support or business enquiries: <a href="mailto:contact@foxshift.net">contact@foxshift.net</a></p>
   </section>
